@@ -1,0 +1,7 @@
+{
+  "name": "AcquaGás Express",
+  "description": "Uma plataforma moderna e rápida para pedidos de água mineral e gás de cozinha, com catálogo completo, agendamento de horários e rastreamento de pedidos em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
